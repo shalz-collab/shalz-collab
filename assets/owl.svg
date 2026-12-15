@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Blue owl mascot">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1E40AF"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFDBFE"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+  </defs>
+  <!-- ear tufts -->
+  <path d="M52 48 L74 74 L40 78 Z" fill="#1E3A8A"/>
+  <path d="M168 48 L146 74 L180 78 Z" fill="#1E3A8A"/>
+  <!-- body -->
+  <ellipse cx="110" cy="124" rx="72" ry="82" fill="url(#body)"/>
+  <!-- belly -->
+  <ellipse cx="110" cy="148" rx="44" ry="54" fill="url(#belly)"/>
+  <g fill="#60A5FA" opacity="0.8">
+    <path d="M92 130 q6 8 12 0" stroke="#3B82F6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M116 130 q6 8 12 0" stroke="#3B82F6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M92 152 q6 8 12 0" stroke="#3B82F6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M116 152 q6 8 12 0" stroke="#3B82F6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M104 174 q6 8 12 0" stroke="#3B82F6" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- wings -->
+  <path d="M42 110 Q24 150 60 188 Q50 150 62 118 Z" fill="#1E3A8A"/>
+  <path d="M178 110 Q196 150 160 188 Q170 150 158 118 Z" fill="#1E3A8A"/>
+  <!-- eyes -->
+  <circle cx="80" cy="94" r="26" fill="#EFF6FF"/>
+  <circle cx="140" cy="94" r="26" fill="#EFF6FF"/>
+  <g>
+    <circle cx="82" cy="96" r="13" fill="#0F172A"/>
+    <circle cx="138" cy="96" r="13" fill="#0F172A"/>
+    <circle cx="86" cy="91" r="4.5" fill="#fff"/>
+    <circle cx="142" cy="91" r="4.5" fill="#fff"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 3 0; 0 0; -3 0; 0 0" dur="6s" repeatCount="indefinite"/>
+  </g>
+  <!-- blink -->
+  <g fill="#3B82F6">
+    <rect x="54" y="68" width="52" height="0">
+      <animate attributeName="height" values="0;0;52;0;0" keyTimes="0;0.92;0.95;0.98;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="114" y="68" width="52" height="0">
+      <animate attributeName="height" values="0;0;52;0;0" keyTimes="0;0.92;0.95;0.98;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- beak -->
+  <path d="M110 104 L99 122 L121 122 Z" fill="#FBBF24"/>
+  <!-- feet -->
+  <g fill="#FBBF24">
+    <rect x="84" y="196" width="10" height="12" rx="4"/>
+    <rect x="97" y="196" width="10" height="12" rx="4"/>
+    <rect x="113" y="196" width="10" height="12" rx="4"/>
+    <rect x="126" y="196" width="10" height="12" rx="4"/>
+  </g>
+</svg>

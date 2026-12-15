@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Build journey timeline">
+<defs><linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#60A5FA"/></linearGradient></defs>
+<rect width="900" height="330" rx="18" fill="#0B1220"/>
+<text x="450" y="38" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#BFDBFE" letter-spacing="3">BUILD JOURNEY</text>
+<line x1="60" y1="170" x2="840" y2="170" stroke="url(#ln)" stroke-width="5" stroke-linecap="round"/>
+<circle r="6" cy="170" fill="#fff"><animate attributeName="cx" values="60;840" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="60" cy="170" r="8" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+<line x1="60" y1="160" x2="60" y2="118" stroke="#334155" stroke-width="2"/>
+<text x="60" y="100" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.5">AUG 2025</text>
+<text x="60" y="119" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">First ships</text>
+<text x="60" y="137" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#93C5FD">travelease · Edumentor</text>
+<circle cx="171" cy="170" r="8" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+<line x1="171" y1="180" x2="171" y2="200" stroke="#334155" stroke-width="2"/>
+<text x="171" y="210" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.5">NOV 2025</text>
+<text x="171" y="229" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Going deeper</text>
+<text x="171" y="247" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#93C5FD">Precare · healthcare</text>
+<circle cx="283" cy="170" r="8" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+<line x1="283" y1="160" x2="283" y2="118" stroke="#334155" stroke-width="2"/>
+<text x="283" y="100" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.5">DEC 2025</text>
+<text x="283" y="119" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Rescue &amp; portfolio</text>
+<text x="283" y="137" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#93C5FD">RESQ · shalinii-s-ios</text>
+<circle cx="394" cy="170" r="8" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+<line x1="394" y1="180" x2="394" y2="200" stroke="#334155" stroke-width="2"/>
+<text x="394" y="210" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.5">FEB 2026</text>
+<text x="394" y="229" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Labs &amp; edge</text>
+<text x="394" y="247" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#93C5FD">ARCOLAB5S · EdgeHome</text>
+<circle cx="506" cy="170" r="8" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+<line x1="506" y1="160" x2="506" y2="118" stroke="#334155" stroke-width="2"/>
+<text x="506" y="100" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.5">MAR 2026</text>
+<text x="506" y="119" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">AI mentors</text>
+<text x="506" y="137" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#93C5FD">codementor-ai · vaultiq</text>
+<circle cx="617" cy="170" r="8" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+<line x1="617" y1="180" x2="617" y2="200" stroke="#334155" stroke-width="2"/>
+<text x="617" y="210" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.5">JUN 2026</text>
+<text x="617" y="229" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Proof &amp; trust</text>
+<text x="617" y="247" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#93C5FD">geoproof · Vyntra</text>
+<circle cx="729" cy="170" r="8" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+<line x1="729" y1="160" x2="729" y2="118" stroke="#334155" stroke-width="2"/>
+<text x="729" y="100" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.5">AUG 2026</text>
+<text x="729" y="119" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Agents &amp; insight</text>
+<text x="729" y="137" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#93C5FD">cocopod-AI · Insight.io</text>
+<circle cx="840" cy="170" r="11" fill="none" stroke="#60A5FA" stroke-width="2"><animate attributeName="r" values="11;20;11" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="840" cy="170" r="11" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+<line x1="840" y1="183" x2="840" y2="200" stroke="#334155" stroke-width="2"/>
+<text x="840" y="210" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="1.5">DEC 2026</text>
+<text x="840" y="229" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Now</text>
+<text x="840" y="247" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#93C5FD">PRECARE-AI · backend</text>
+</svg>
