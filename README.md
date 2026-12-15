@@ -12,17 +12,13 @@
 
 ## 🦉 Streak Tracker
 
-<table align="center">
-  <tr>
-    <td align="center" width="230">
-      <img src="assets/owl.svg" alt="Owl mascot" width="200"/>
-      <br/><sub><b>Night-owl mode: on</b></sub>
-    </td>
-    <td align="center">
-      <img src="https://streak-stats.demolab.com?user=shalz-collab&hide_border=true&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=93C5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=7DA8E8" alt="GitHub streak" width="100%"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/streak-owl.svg" alt="Owl walking across my contribution grid" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shalz-collab&hide_border=true&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=93C5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=7DA8E8" alt="GitHub streak"/>
+</p>
 
 ---
 
